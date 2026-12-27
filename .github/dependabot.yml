@@ -9,6 +9,7 @@ updates:
     groups:
       actions:
         update-types:
+          - major
           - minor
           - patch
 
@@ -24,3 +25,4 @@ updates:
     groups:
       uv-development:
         dependency-type: development
+from stat1c-void/dependabot/npm_and_yarn/npm-development-be3948a171
